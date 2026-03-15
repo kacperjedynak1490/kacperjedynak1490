@@ -1,16 +1,30 @@
-## Hi there 👋
+# Cześć, jestem Kacper! 👋
 
-<!--
-**kacperjedynak1490/kacperjedynak1490** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🚀 Data Engineering Student | Absolwent Technikum Informatycznego | Sportowiec
 
-Here are some ideas to get you started:
+Jestem studentem 2. roku **Inżynierii i Analizy Danych (IAD)** na **AGH w Krakowie**. Przez 10 lat trenowałem wyczynowo lekkoatletykę, co wyrobiło we mnie żelazną dyscyplinę, dbałość o detale i analityczne podejście do optymalizacji wyników. 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Obecnie przenoszę te sportowe nawyki do świata IT. Skupiam się na inżynierii danych, automatyzacji przepływów (ETL) oraz czyszczeniu i przygotowywaniu brudnych zbiorów danych do rzetelnej analizy. Równolegle, w ramach zajęć na uczelni, stawiam swoje pierwsze kroki w świecie Sztucznej Inteligencji.
+
+---
+
+### 🛠️ Technologie i Narzędzia
+
+- **Języki programowania:** Python, SQL
+- **Przetwarzanie Danych:** Pandas, relacyjne bazy danych
+- **Narzędzia:** Git / GitHub, MS Excel, Jupyter Notebook
+- **Koncepcje:** Procesy ETL, Data Cleaning, eksploracyjna analiza danych (EDA)
+
+---
+
+### 🌱 Czego aktualnie się uczę?
+
+- Budowania potoków danych (Data Pipelines).
+- Zaawansowanych zapytań analitycznych w SQL (Window Functions).
+- Podstaw algorytmów AI (w ramach bieżącego semestru na AGH).
+
+---
+
+### 📫 Skontaktuj się ze mną
+
+- **Email:** jedynakkacper2004@gmail.com
